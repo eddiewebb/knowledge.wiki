@@ -1,4 +1,4 @@
 Welcome to the knowledge wiki!
 
 
-[Pair Programming]
+[Pair Programming](/pair_programming.wiki)
